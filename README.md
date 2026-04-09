@@ -1,7 +1,6 @@
 # Factor Analysis
 
-A introduction to Factor Analysis, a dimensionality reduction technique used to identify underlying latent variables that explain correlations among observed variables.
-
+This notebook provides a introduction to Factor Analysis, a dimensionality reduction technique used to identify underlying latent variables (factors) that explain the correlations among observed variables.
 ## What is Factor Analysis?
 
 Factor Analysis assumes that observed variables are linear combinations of unobserved latent factors. It helps:
@@ -23,7 +22,7 @@ Factor Analysis assumes that observed variables are linear combinations of unobs
 
 ```bash
 python -m venv venv
-venv\\Scripts\\activate
+venv\Scripts\activate.bat
 ```
 
 **On macOS/Linux:**
